@@ -38,19 +38,19 @@ This use case is demonstrated by searching data across the sources from question
 
 **ii.Compare differences in topology, metadata, and data values between two scenarios in the Lower Bear River watershed, Utah**
 12.How do two scenarios differ in topology in a master network?
-![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/Q12.png)
+![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/q12.png)
 
 
 13.How do two scenarios differ in metadata in a master network?
-![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/Q13.png)
+![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/q13.png)
 
 14.How do two scenarios differ in data values in a master network?
-![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/Q14.png)
+![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/q14.png)
 
 **iii.Identify available and missing data to expand the Lower Bear River Model to the Bear River Watershed**
 
 15.What are the available instances and their data of Object Types used in WEAP in the upper Bear River Watershed?
-![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/Q15.png)
+![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/Q16.png)
 
 16.What are the missing instances to expand the WEAP Lower Bear River model to the entire watershed? 
-![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/Q16.png)
+![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/q17.png)
