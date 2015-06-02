@@ -2,7 +2,7 @@
 
 1.	What are the water system infrastructure components?
 
-2.	What is the data value(s) of an attribute of a system component?
+2.	What is the data value(s) of an attribute of a system component?  
 2.1 Binary  
 2.2 Parameter  
 2.3 Seasonal Parameter   
