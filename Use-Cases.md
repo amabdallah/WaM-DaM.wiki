@@ -1,8 +1,8 @@
 #### Use Cases to Demonstrate the Capabilities and Benefits of WaM-DaM
 
-1.	What are the water system infrastructure components?
-[Query]() 
-[Result]()
+1.	What are the water system infrastructure components?  
+[Query]()   
+[Result]()  
 2.	What is the data value(s) of an attribute of a system component?  
 2.1 Binary  
 2.2 Parameter  
