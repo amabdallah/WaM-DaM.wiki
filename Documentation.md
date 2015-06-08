@@ -17,3 +17,4 @@ Download spreadsheet of the [ReviewedSystems](https://github.com/amabdallah/WaM-
 
 
 ## WaM-DaM storage Entities
+[Data Storage in WaM-DaM](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Storage.md)
