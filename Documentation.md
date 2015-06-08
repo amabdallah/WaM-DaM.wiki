@@ -17,4 +17,4 @@ WaM-DaM is organized into four schemas: i) core concepts (blue) which represent 
 
 
 ### WaM-DaM storage Entities
-[Data Storage in WaM-DaM](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Storage.md)holds data values of different types based on the user’s choice (e.g., time series and text). 
+[Data Storage in WaM-DaM](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Storage.md) holds data values of different types based on the user’s choice (e.g., time series and text). 
