@@ -1,7 +1,8 @@
 ## WaM-DaM Documentation Index
 
 ### Scope
-
+The [scope] (https://github.com/amabdallah/WaM-DaM/blob/master/docs/Scope.md)
+of WaM-DaM is discussed here 
 
 ### Reviewed Systems 
 Download spreadsheet of the [ReviewedSystems](https://github.com/amabdallah/WaM-DaM/blob/master/docs/ReviewedDataManagement%20Systems.xlsx)
