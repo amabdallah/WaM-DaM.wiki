@@ -1,13 +1,11 @@
 Welcome to the WaM-DaM1.0 wiki! You can navigate through this documentation at these pages: 
 
-Important Design Questions 
+* Rationale
 
-Introduction
+* Important Design Questions 
 
-Methods and Design
-
-WaM-DaM conceptual design diagram
-
-![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/WIKI/WaMDaM%20core%20flowchart.jpg)
+*Documentation
 
 Synthesis of Prior Work
+
+![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/WIKI/WaM-DaM.jpg)
