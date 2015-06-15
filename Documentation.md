@@ -1,5 +1,7 @@
 ## WaM-DaM Documentation Index
 
+### Scope
+
 
 ### Reviewed Systems 
 Download spreadsheet of the [ReviewedSystems](https://github.com/amabdallah/WaM-DaM/blob/master/docs/ReviewedDataManagement%20Systems.xlsx)
