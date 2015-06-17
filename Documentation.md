@@ -5,7 +5,7 @@ The [scope] (https://github.com/amabdallah/WaM-DaM/blob/master/docs/Scope.md)
 of WaM-DaM is discussed here 
 
 ### Reviewed Systems 
-
+To draw the common and needed data features for a generic design, we reviewed thirty common available systems models and data management systems. These systems are either used extensively in the literature, we have experience with them, or our collaborators are using them in their active research. You can download and the [Reviewed Systems](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Reviewed%20Systems.md)
 
 ### WaM-DaM Architecture
 WaM-DaM is organized into four schemas: i) core concepts (blue) which represent the key configuring concepts of WaM-DaM modular design, ii) metadata (orange) which represents key metadata that help users correctly and unambiguously interpret their data, iii) controlled vocabulary (purple) which enforces the consistent use of terms across disparate data sources, and iv) data storage (red) which holds data values of different types based on the user’s choice (e.g., time series and text)
