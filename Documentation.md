@@ -15,8 +15,9 @@ WaM-DaM is organized into four schemas: i) core concepts (blue) which represent 
 
 ## Software 
 I used <a href="http://www.dbwrench.com" target="_blank">DbWrench 3.2.4</a> to draw the Entity-Relationship (ER) diagram of WaM-DaM logical Data Model
-**Credit** I used the this DDL Script in Python [by Tony Castranova] that converts the DbWrench XML file of WaM-DaM to forward engineer to MsSQL, MySQL, and PostgreSQL.
-https://github.com/ODM2/ODM2/tree/master/src/build_schemas
+
+**Credit** I adapted this [DDL generator](https://github.com/ODM2/ODM2/tree/master/src/build_schemas) script written in Python [by Tony Castranova] that converts the DbWrench XML file of WaM-DaM to forward engineer to MsSQL, MySQL, and PostgreSQL.
+
 
 
 ### WaM-DaM Core Entities
