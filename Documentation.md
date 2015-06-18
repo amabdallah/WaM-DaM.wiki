@@ -6,7 +6,7 @@ of WaM-DaM and the list the types of data that it can handle
 
 ### Reviewed Systems 
 To draw the common and needed data features for a generic design, we reviewed thirty common available systems models and data management systems. These systems are either used extensively in the literature, we have experience with them, or our collaborators are using them in their active research.These models or systems are not inclusive or necessarily representative of the vast inventory of models. However, these models represent a wide and diverse range of used methods to organize and model water management data. Additional probable features in other models can be accommodated in future improvements to WaM-DaM.
-You can download and the [Reviewed Systems](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Reviewed_Systems.md)
+Check out further details about the [Reviewed Systems](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Reviewed_Systems.md)
 
 ### WaM-DaM Architecture
 WaM-DaM is organized into four schemas: i) core concepts (blue) which represent the key configuring concepts of WaM-DaM modular design, ii) metadata (orange) which represents key metadata that help users correctly and unambiguously interpret their data, iii) controlled vocabulary (purple) which enforces the consistent use of terms across disparate data sources, and iv) data storage (red) which holds data values of different types based on the user’s choice (e.g., time series and text)
@@ -14,7 +14,7 @@ WaM-DaM is organized into four schemas: i) core concepts (blue) which represent 
  Check out the current WaM-DaM logical data model [schema](http://amabdallah.github.io/WaM-DaM/
 
 ## Software 
-I used [DbWrench 3.2.4](http://www.dbwrench.com) to draw the Entity-Relationship (ER) diagram of WaM-DaM logical Data Model
+I used <a href="http://www.dbwrench.com" target="_blank">DbWrench 3.2.4</a> to draw the Entity-Relationship (ER) diagram of WaM-DaM logical Data Model
 **Credit** I used the this DDL Script in Python [by Tony Castranova] that converts the DbWrench XML file of WaM-DaM to forward engineer to MsSQL, MySQL, and PostgreSQL.
 https://github.com/ODM2/ODM2/tree/master/src/build_schemas
 
