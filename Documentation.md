@@ -22,10 +22,12 @@ I used <a href="http://www.dbwrench.com" target="_blank">DbWrench 3.2.4</a> to d
 The <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Core.md" target="_blank">Core entities</a> in WaM-DaM comprise ten configuring entities that are needed to infer the context of and relationship between water management data values in a water system. These core entities are Data Structure, Object Type, Attribute, Instance, Master Network, Scenario, and Data Storage, and MetadataMapping (blue boxes in Figure 2). ObjectAttributes and ScenarioMetadata are bridge tables that allow associating many records of each side with the other. 
 
 ### WaM-DaM Metadata Entities
-The <a href="http://amabdallah.github.io/WaM-DaM/diagrams/Metadata.html" target="_blank">Metadata entities</a> in WaM-DaM comprise nine key tables that help uses define descriptive and explicit metadata to support the correct and unambiguous interpretation of the core entities
+The <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Metadata.md" target="_blank">Metadata entities</a> in WaM-DaM comprise nine key tables that help uses define descriptive and explicit metadata to support the correct and unambiguous interpretation of the core entities
 
 ### WaM-DaM Controlled Vocabulary Entities
-
+Controlled Vocabulary <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Controlled_vocabularies.md
+" target="_blank">controlled Vocabulary (CV)</a> impose semantics consistency for important fields in WaM-DaM. There are 18 CV tables in WaM-DaM. We populated these tables with test data. Users can adopt the CV entries or add new terms. 
+<a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Future_Work.md" target="_blank">Future work</a> can develop complete lists of CV terms for water management data.    
 
 ### WaM-DaM storage Entities
 <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Storage.md" target="_blank">Data Storage</a> in WaM-DaM holds data values of different types based on the user’s choice (e.g., time series and text). 
