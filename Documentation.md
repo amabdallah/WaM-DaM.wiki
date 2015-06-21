@@ -26,8 +26,7 @@ The <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Core.md" tar
 The <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Metadata.md" target="_blank">Metadata entities</a> in WaM-DaM comprise nine key tables that help uses define descriptive and explicit metadata to support the correct and unambiguous interpretation of the core entities
 
 ### WaM-DaM Controlled Vocabulary Entities
-Controlled Vocabulary <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Controlled_vocabularies.md
-" target="_blank">controlled Vocabulary (CV)</a> impose semantics consistency for important fields in WaM-DaM. There are 18 CV tables in WaM-DaM. We populated these tables with test data. Users can adopt the CV entries or add new terms. 
+Controlled Vocabulary <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Controlled_vocabularies.md" target="_blank">controlled Vocabulary (CV)</a> impose semantics consistency for important fields in WaM-DaM. There are 18 CV tables in WaM-DaM. We populated these tables with test data. Users can adopt the CV entries or add new terms. 
 <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Future_Work.md" target="_blank">Future work</a> can develop complete lists of CV terms for water management data.    
 
 ### WaM-DaM storage Entities
