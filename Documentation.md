@@ -5,7 +5,7 @@ WaM-DaM is specifically designed to support Systems water management data. We dr
 of WaM-DaM and the list the types of data that it can handle 
 
 ### Reviewed Systems 
-To draw the common and needed data features for a generic design, we reviewed thirty common available systems models and data management systems. These systems are either used extensively in the literature, we have experience with them, or our collaborators are using them in their active research.These models or systems are not inclusive or necessarily representative of the vast inventory of models. However, these models represent a wide and diverse range of used methods to organize and model water management data. Additional probable features in other models can be accommodated in future improvements to WaM-DaM.
+To draw the common and needed data features for a generic design, we reviewed thirty common available systems models and data management systems. These systems are either used extensively in the literature, we have experience with them, or our collaborators are using them in their active research. These models or systems are not inclusive or necessarily representative of the vast inventory of models. However, these models represent a wide and diverse range of used methods to organize and model water management data. Additional probable features in other models can be accommodated in future improvements to WaM-DaM.
 Check out further details about the [Reviewed Systems](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Reviewed_Systems.md)
 
 ### WaM-DaM Architecture
@@ -30,4 +30,4 @@ Controlled Vocabulary <a href="https://github.com/amabdallah/WaM-DaM/blob/master
 <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Future_Work.md" target="_blank">Future work</a> can develop complete lists of CV terms for water management data.    
 
 ### WaM-DaM storage Entities
-<a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Storage.md" target="_blank">Data Storage</a> in WaM-DaM holds data values of different types based on the user’s choice (e.g., time series and text). 
+<a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Storage.md" target="_blank">Data Storage</a> in WaM-DaM holds data values of different types based on the user’s choice (e.g., time series and text).
