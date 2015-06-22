@@ -14,6 +14,10 @@ I used <a href="http://www.dbwrench.com" target="_blank">DbWrench 3.2.4</a> to d
 **Credit** 
 I adapted this <a href="https://github.com/ODM2/ODM2/tree/master/src/build_schemas" target="_blank">DDL generator</a> script written in Python [by Tony Castranova] that converts the DbWrench XML file of WaM-DaM to forward engineer to MsSQL, MySQL, and PostgreSQL.
 
+### WaM-DaM Design principles 
+We complied eight <a href="https://github.com/amabdallah/WaM-DaM/blob/master/docs/Design_principles.md" target="_blank">design principles</a> for WaM-DaM based on the reviewed systems, important questions, and uses cases. It is the key contribution of WaM-DaM to support all these principles together: flexible and extensible modular design, networks, scenarios, conditional query for subsets of data, dynamic controlled vocabulary, reusable descriptive and explicit metadata, multiple data formats for systems models, and open-source environment.
+
+
 ### WaM-DaM Architecture
 WaM-DaM is organized into four schemas: i) core concepts (blue) which represent the key configuring concepts of WaM-DaM modular design, ii) metadata (orange) which represents key metadata that help users correctly and unambiguously interpret their data, iii) controlled vocabulary (purple) which enforces the consistent use of terms across disparate data sources, and iv) data storage (red) which holds data values of different types based on the user’s choice (e.g., time series and text)
 
