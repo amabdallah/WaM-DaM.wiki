@@ -1,11 +1,11 @@
-Welcome to the WaM-DaM1.0 wiki! You can navigate through this documentation at these pages: 
+Here is an index of the pages of WaM-DaM: 
 
-* [Rationale and context](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Rationale%20and%20context.md)
+* [Rationale and Context](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Rationale_Context.md)
 
-* Important Design Questions 
+* [Important Design Questions](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Desgign_Questions.md)
 
-*Documentation
+* [Design Principles](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Design_principles.md) 
 
-Synthesis of Prior Work
+* [Scope](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Scope.md)
 
-![](https://github.com/amabdallah/WaM-DaM1.0/blob/master/Files/WIKI/WaM-DaM.jpg)
+* [Documentation](https://github.com/amabdallah/WaM-DaM/blob/master/docs/Documentation.md)
